@@ -1,4 +1,3 @@
-import { TELEGRAM_URL } from "../config.js";
 import { TelegramIcon, ChatIcon } from "./icons.jsx";
 
 export default function ChannelButtons({ onOpenChat }) {
